@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy – Tristan Personal</title>
+  <meta name="description" content="Privacy Policy of Tristan Personal, a private Google OAuth client for rclone.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="./">Tristan Personal</a>
+    <nav>
+      <a href="./">Home</a>
+      <a href="privacy.html" aria-current="page">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: 17 December 2026</p>
+
+    <p>This policy tells how Tristan Personal (“the app”) accesses, uses, stores and shares Google user data. Tristan Darricau (“the developer”) operates the app. Contact: <a href="mailto:tristan.darricau@gmail.com">tristan.darricau@gmail.com</a>.</p>
+
+    <h2>1. What the app is</h2>
+    <p>The app is a Google OAuth client that the open-source tool <a href="https://rclone.org/">rclone</a> uses to connect to Google Drive. rclone runs on the computer of the user. The app has no server, no website account and no database.</p>
+
+    <h2>2. Google user data that the app accesses</h2>
+    <p>When the user signs in, the app asks for this scope:</p>
+    <ul>
+      <li><code>https://www.googleapis.com/auth/drive</code>: see, edit, create and delete the Google Drive files of the user.</li>
+    </ul>
+    <p>With this scope, rclone can access:</p>
+    <ul>
+      <li>The files and the folders in Google Drive, and the shared drives that the user can access.</li>
+      <li>The metadata of the files: names, sizes, dates, checksums and MIME types.</li>
+      <li>The storage quota of the account.</li>
+    </ul>
+    <p>The app does not ask for the contacts, the email messages, the calendar or any other Google data.</p>
+
+    <h2>3. How the app uses Google user data</h2>
+    <p>The app uses the data only to do the operations that the user starts in rclone:</p>
+    <ul>
+      <li>List, download and upload files.</li>
+      <li>Compare a local folder with a Google Drive folder.</li>
+      <li>Move, rename and delete files to keep two locations in sync.</li>
+    </ul>
+    <p>The app does not use the data for advertising, for profiling, for sale, or to train an artificial intelligence or a machine-learning model.</p>
+
+    <h2>4. Where the data is stored</h2>
+    <p>The data goes directly between the Google servers and the computer of the user. The developer does not operate a server that receives, stores or processes Google user data.</p>
+    <p>rclone stores the OAuth access token and the refresh token in its configuration file (<code>rclone.conf</code>) on the computer of the user. The user can encrypt this file with the rclone configuration password. Files that rclone downloads stay on the storage that the user selects.</p>
+
+    <h2>5. How the app shares data</h2>
+    <p>The app does not share, transfer or sell Google user data to a third party. The data goes only to the destination that the user configures in rclone, for example a local disk or another storage provider of the user.</p>
+
+    <h2>6. Data retention and deletion</h2>
+    <p>The developer keeps no copy of Google user data, so there is no data to delete on the side of the developer. To remove the access of the app:</p>
+    <ol>
+      <li>Go to <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      <li>Select Tristan Personal.</li>
+      <li>Remove the access.</li>
+      <li>Delete the Google Drive remote from <code>rclone.conf</code>, or run <code>rclone config delete &lt;remote&gt;</code>.</li>
+    </ol>
+
+    <h2>7. Security</h2>
+    <p>All communication with the Google APIs uses HTTPS. The tokens stay on the computer of the user. The user is responsible for the security of that computer and of the rclone configuration file.</p>
+
+    <h2>8. Compliance with the Google API Services User Data Policy</h2>
+    <div class="card">
+      <p>The use and transfer of information that Tristan Personal receives from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    </div>
+
+    <h2>9. Children</h2>
+    <p>The app is not for children under 16 years old.</p>
+
+    <h2>10. Your rights</h2>
+    <p>You can ask the developer a question about your data, or ask to use a right that the General Data Protection Regulation (GDPR) gives you. Send an email to <a href="mailto:tristan.darricau@gmail.com">tristan.darricau@gmail.com</a>. You can also make a complaint to your data protection authority. In France, this authority is the <a href="https://www.cnil.fr/">CNIL</a>.</p>
+
+    <h2>11. Changes to this policy</h2>
+    <p>The developer can change this policy. The new version will be on this page with a new effective date.</p>
+  </main>
+
+  <footer>
+    <p>Tristan Personal is an independent project. It has no affiliation with Google or with the rclone project. Google Drive is a trademark of Google LLC.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tristan Personal</title>
+  <meta name="description" content="Tristan Personal is a private OAuth client that lets rclone back up and sync the Google Drive files of its developer.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="./">Tristan Personal</a>
+    <nav>
+      <a href="./" aria-current="page">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Tristan Personal</h1>
+    <p class="lede">A private Google OAuth client for <a href="https://rclone.org/">rclone</a>. It lets rclone copy, sync and back up files in Google Drive.</p>
+
+    <h2>What the app does</h2>
+    <p>Tristan Personal is not a website or a hosted service. It is an OAuth client ID that the open-source command-line tool rclone uses to connect to Google Drive.</p>
+    <p>With this client, rclone can do these operations on the Google Drive of the signed-in user:</p>
+    <ul>
+      <li>List the files and the folders.</li>
+      <li>Download files to a local computer.</li>
+      <li>Upload files from a local computer.</li>
+      <li>Move, rename and delete files to keep two locations in sync.</li>
+    </ul>
+    <p>rclone runs only on the computer of the user. The files go directly between Google Drive and that computer. No server of the developer receives the files or the access tokens.</p>
+
+    <h2>How the app uses Google user data</h2>
+    <p>The app asks for the Google Drive scope <code>https://www.googleapis.com/auth/drive</code>. rclone needs this scope to read and write the files that the user selects for a backup or a sync. The app uses the data only for these operations, on the request of the user.</p>
+    <p>The <a href="privacy.html">Privacy Policy</a> gives the full details.</p>
+
+    <div class="card">
+      <p><strong>Who can use the app.</strong> Tristan Personal is for the personal use of its developer, Tristan Darricau. The developer does not offer it to the public and gives no support to other users.</p>
+    </div>
+
+    <h2>Contact</h2>
+    <p>For a question about the app, send an email to <a href="mailto:tristan.darricau@gmail.com">tristan.darricau@gmail.com</a>.</p>
+  </main>
+
+  <footer>
+    <p>Tristan Personal is an independent project. It has no affiliation with Google or with the rclone project. Google Drive is a trademark of Google LLC.</p>
+  </footer>
+</body>
+</html>
